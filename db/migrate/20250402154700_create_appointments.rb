@@ -4,6 +4,7 @@ class CreateAppointments < ActiveRecord::Migration[8.0]
       t.datetime :date
       t.belongs_to :doctor, index: true
       t.belongs_to :patient, index: true
+      t.string :city
       t.timestamps
     end
   end
